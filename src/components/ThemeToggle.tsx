@@ -15,12 +15,12 @@ export function ThemeToggle() {
           ? `Switch to ${theme === "dark" ? "light" : "dark"} mode`
           : "Toggle color theme"
       }
-      className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-200 bg-white text-zinc-700 transition hover:bg-zinc-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800"
+      className="group inline-flex h-9 w-9 items-center justify-center rounded-lg border border-blue-100 bg-white text-slate-700 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50 hover:text-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 active:translate-y-0 active:scale-95 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-blue-300"
     >
       {mounted && theme === "light" ? (
-        <Moon className="h-4 w-4" />
+        <Moon className="h-4 w-4 transition-transform duration-300 group-hover:-rotate-12" />
       ) : (
-        <Sun className="h-4 w-4" />
+        <Sun className="h-4 w-4 transition-transform duration-300 group-hover:rotate-45" />
       )}
     </button>
   );

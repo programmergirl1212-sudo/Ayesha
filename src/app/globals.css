@@ -8,7 +8,7 @@
   }
 
   body {
-    @apply bg-zinc-50 text-zinc-900 antialiased selection:bg-indigo-500/20 selection:text-indigo-700 dark:bg-zinc-950 dark:text-zinc-100 dark:selection:bg-indigo-400/25 dark:selection:text-indigo-200;
+    @apply bg-white text-slate-900 antialiased transition-colors duration-300 selection:bg-blue-600/15 selection:text-blue-700 dark:bg-slate-950 dark:text-slate-100 dark:selection:bg-blue-400/25 dark:selection:text-blue-200;
   }
 }
 
@@ -16,12 +16,12 @@
   background-size: 36px 36px;
   background-image: linear-gradient(
       to right,
-      rgba(113, 113, 122, 0.08) 1px,
+      rgba(37, 99, 235, 0.06) 1px,
       transparent 1px
     ),
     linear-gradient(
       to bottom,
-      rgba(113, 113, 122, 0.08) 1px,
+      rgba(37, 99, 235, 0.06) 1px,
       transparent 1px
     );
 }
@@ -29,12 +29,63 @@
 .dark .bg-grid-pattern {
   background-image: linear-gradient(
       to right,
-      rgba(161, 161, 170, 0.06) 1px,
+      rgba(96, 165, 250, 0.07) 1px,
       transparent 1px
     ),
     linear-gradient(
       to bottom,
-      rgba(161, 161, 170, 0.06) 1px,
+      rgba(96, 165, 250, 0.07) 1px,
       transparent 1px
     );
+}
+
+@layer utilities {
+  .nav-link-underline {
+    position: relative;
+  }
+
+  .nav-link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.25rem;
+    height: 2px;
+    border-radius: 9999px;
+    background-color: #2563eb;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .dark .nav-link-underline::after {
+    background-color: #60a5fa;
+  }
+
+  .nav-link-underline:hover::after,
+  .nav-link-underline:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  .card-image-zoom img {
+    transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .card-image-zoom:hover img {
+    transform: scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

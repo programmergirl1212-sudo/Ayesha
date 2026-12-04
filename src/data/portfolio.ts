@@ -98,7 +98,7 @@ export const portfolioData = {
       ],
       liveUrl: "https://example.com",
       repoUrl: "https://github.com",
-      gradient: "from-indigo-500/20 via-sky-500/10 to-transparent",
+      gradient: "from-blue-500/20 via-sky-500/10 to-transparent",
     },
     {
       slug: "studio-ui-kit",
@@ -122,7 +122,7 @@ export const portfolioData = {
       ],
       liveUrl: "https://example.com",
       repoUrl: "https://github.com",
-      gradient: "from-emerald-500/20 via-teal-500/10 to-transparent",
+      gradient: "from-sky-500/20 via-cyan-500/10 to-transparent",
     },
     {
       slug: "deployflow-cli",
@@ -145,7 +145,7 @@ export const portfolioData = {
         { label: "Daily Previews", value: "30+" },
       ],
       repoUrl: "https://github.com",
-      gradient: "from-amber-500/20 via-orange-500/10 to-transparent",
+      gradient: "from-blue-600/20 via-indigo-500/10 to-transparent",
     },
     {
       slug: "quill-collab-notes",
@@ -168,7 +168,7 @@ export const portfolioData = {
       ],
       liveUrl: "https://example.com",
       repoUrl: "https://github.com",
-      gradient: "from-violet-500/20 via-fuchsia-500/10 to-transparent",
+      gradient: "from-cyan-500/20 via-blue-500/10 to-transparent",
     },
   ] satisfies Project[],
   experience: [
